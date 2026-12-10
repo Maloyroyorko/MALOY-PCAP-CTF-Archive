@@ -1,0 +1,182 @@
+MALOY PCAP BENCHMARK — PRIVATE ANSWER KEY
+30 offline synthetic challenges. Keep outside tool input directory.
+
+01 | EASY | capture_01.pcap
+Flag: MALOY{893d0c85065c6cf39d2f3f66}
+Recovery: Syslog UDP payload.
+Bytes: 1,522,820 | Packets: 3,347
+SHA-256: cfd8e002b23d4a4741456f6a1292f275b4f42f0c996c6c3ffe09298767887677
+
+02 | EASY | capture_02.pcap
+Flag: MALOY{fadb515810859668c6a1c731}
+Recovery: HTTP response body.
+Bytes: 1,204,904 | Packets: 2,662
+SHA-256: 8c85c7fa98e7d826ab685bc26330adfa4f85cdf4169ed9828f123c19f0ca7a45
+
+03 | EASY | capture_03.pcap
+Flag: MALOY{70654701a9018cf773418f6d}
+Recovery: DNS TXT response.
+Bytes: 1,362,054 | Packets: 2,917
+SHA-256: 5e26499bcf6adee67213751ad8fe5ed6f2a18b2b45bb54370fabacd0caa835d7
+
+04 | EASY | capture_04.pcap
+Flag: MALOY{fc54de53087e7769b824b6ca}
+Recovery: ICMP echo payload.
+Bytes: 1,650,426 | Packets: 3,454
+SHA-256: 04d7f02d67bb7fd6a3975293f1d2cd4e958ddeba06f57723c302c5d7a8cd9fb0
+
+05 | EASY | capture_05.pcap
+Flag: MALOY{845b503a7fb9d7150a846135}
+Recovery: SMTP-like message body in client stream.
+Bytes: 1,702,309 | Packets: 3,627
+SHA-256: cc5e1032d15b1f3d753570e0ee4b0f565ddada38789e77b4a961be6d7a9b8fee
+
+06 | EASY | capture_06.pcap
+Flag: MALOY{1f3b2f0577b3e9f16ac38a06}
+Recovery: Plain TCP record service port 2121.
+Bytes: 1,659,856 | Packets: 3,579
+SHA-256: 7522824de77141ff260094d3e5e60894667c10c1c1ca6218179235f70ad4618b
+
+07 | EASY | capture_07.pcap
+Flag: MALOY{6379a2543ffa00a9a4cbbf98}
+Recovery: UDP JSON reference.
+Bytes: 1,184,850 | Packets: 2,624
+SHA-256: 11b9b9530e893f1f6ef6d9f0c75e861692b465ccb838a4fdb8e81d8cbabce0f4
+
+08 | EASY | capture_08.pcap
+Flag: MALOY{f655ffaf95370e963d2d0dfe}
+Recovery: HTTP Set-Cookie header.
+Bytes: 1,609,300 | Packets: 3,383
+SHA-256: 06866f57b29e17d4fcabd1059dafad0a6612e1c7a3d07a3bf1008dcbdae18c52
+
+09 | EASY | capture_09.pcap
+Flag: MALOY{d171c13cb18bf783caf97c84}
+Recovery: XML over HTTP.
+Bytes: 1,320,724 | Packets: 2,876
+SHA-256: e73881373214721585dfa17eab124c0c82d6830cc2e7a16384b19e1eef66635a
+
+10 | EASY | capture_10.pcap
+Flag: MALOY{32e7d5fe3f3ec769cd816b5e}
+Recovery: TCP record service port 7000.
+Bytes: 1,645,919 | Packets: 3,675
+SHA-256: f9a7f87d97e17dff7a7188e3778f0e8ea5a5bf4edc9c1b27bbc3547624ea6a8f
+
+11 | MEDIUM | capture_11.pcap
+Flag: MALOY{dcdb595fde5f84c7f0763ab3}
+Recovery: JSON value, Base64.
+Bytes: 1,761,713 | Packets: 4,016
+SHA-256: 2850926f198cd53cd83826273dc3efdaa17c2f690bc1e1c32f3cb78fa9845702
+
+12 | MEDIUM | capture_12.pcap
+Flag: MALOY{c4d73c3119a669f90d3c0d8d}
+Recovery: UDP hex value.
+Bytes: 1,693,420 | Packets: 3,779
+SHA-256: 5ea64f5f4c61fe8c69ed73cd3f44af5006ce06ae1435d9b4f39d74744a1a655a
+
+13 | MEDIUM | capture_13.pcap
+Flag: MALOY{8fc5d31f34114880aeafeb04}
+Recovery: HTTP gzip decompress.
+Bytes: 1,388,288 | Packets: 2,949
+SHA-256: 5752c1ee8d3a621be9290e871270b002b14b37ec0366a6be47ffd1bce175d448
+
+14 | MEDIUM | capture_14.pcap
+Flag: MALOY{e3968257f026b564c04b4bf4}
+Recovery: Extract HTTP ZIP note.txt.
+Bytes: 1,748,581 | Packets: 3,982
+SHA-256: 2c41e635965b7a4ae0321b032c6831320373960acbad1a8e5a32ecbe3831ab27
+
+15 | MEDIUM | capture_15.pcap
+Flag: MALOY{80d63ed23dd0fcfa5389a5ff}
+Recovery: HTTP UTF-16 decode.
+Bytes: 1,197,633 | Packets: 2,591
+SHA-256: a314b3f1e58febc5e3784bf39c20f0e0bb1813c1412e069150a5ea1b89f910e0
+
+16 | MEDIUM | capture_16.pcap
+Flag: MALOY{3188a320a7f065220f9de9e8}
+Recovery: MIME quoted-printable decode.
+Bytes: 1,782,888 | Packets: 3,827
+SHA-256: 5070ae7a19985dcbc96b0fbbb3532a226c6d3fbaac0d83bf880682e040128f3c
+
+17 | MEDIUM | capture_17.pcap
+Flag: MALOY{3b800815d9d80e6dab3c1e75}
+Recovery: TCP sequence reassembly, duplicate removal.
+Bytes: 1,583,762 | Packets: 3,485
+SHA-256: e4d14a3841b50f423cab5ae95814fa27dd55abc329fd93c7b33db61eaa127568
+
+18 | MEDIUM | capture_18.pcap
+Flag: MALOY{16351e2aa947fb34f7610e68}
+Recovery: Sort indexed DNS TXT chunks, concatenate, Base64.
+Bytes: 1,270,101 | Packets: 2,707
+SHA-256: 4f82f0df1ac8c667a6c61b1eef084a0662ca68be29e935def1317a62d4bea1a5
+
+19 | MEDIUM | capture_19.pcap
+Flag: MALOY{54baab3fa535c416ec15a680}
+Recovery: Extract PNG, read compressed Comment metadata.
+Bytes: 1,256,093 | Packets: 2,850
+SHA-256: 143398f178b040fc182063d5df9a7213ff7cd0e48a1b5c09591198b8d7c8372f
+
+20 | MEDIUM | capture_20.pcap
+Flag: MALOY{bc71c8a582b7d4dbbe6541d4}
+Recovery: UDP ZLIB marker, decompress.
+Bytes: 1,548,917 | Packets: 3,343
+SHA-256: 9dd63083fe8d5f4bdefd97f60acf55bad6601bf2af6a0006f19820dfa556b20a
+
+21 | HARDEST | capture_21.pcap
+Flag: MALOY{d500f7b8847aab2b30610a1a}
+Recovery: TCP reassembly, ZIP twice, gzip, Base85.
+Bytes: 1,351,349 | Packets: 2,869
+SHA-256: d6c7f2426ed900a9bc0e4ad113591f479384253c21323ef6a82d1360085eee0b
+
+22 | HARDEST | capture_22.pcap
+Flag: MALOY{79bb0aa29b84a71e5925f31c}
+Recovery: HTTP Content-Range reconstruction, gzip, JSON Base64.
+Bytes: 1,676,828 | Packets: 3,746
+SHA-256: e43b5a8054ee400524ad428b65270ea925349358dcf7d08cf836f321260840ec
+
+23 | HARDEST | capture_23.pcap
+Flag: MALOY{adf70a715558e738dda358e1}
+Recovery: Base64 ciphertext XOR with manifest hex key.
+Bytes: 1,298,357 | Packets: 2,879
+SHA-256: 268949df4b9ac2a3b0550bcbedd0befd30f3407138002dd9eedb18c4566aaa28
+
+24 | HARDEST | capture_24.pcap
+Flag: MALOY{686cd08a676c61c01120c70c}
+Recovery: Extract PNG RGB LSB; length prefix; zlib; Base32.
+Bytes: 1,587,434 | Packets: 3,476
+SHA-256: 17717237df9afac0f44e5e30f0e0e294f06542904f3d660bf2d823c9558d47d4
+
+25 | HARDEST | capture_25.pcap
+Flag: MALOY{070ad98b0421f0eba22e4663}
+Recovery: WAV tone decode, nibble pairs, Base32.
+Bytes: 1,555,884 | Packets: 3,323
+SHA-256: cc3d5afecf372b91873a238a7b84c3eeafbd0e1155fd50d6444fce31bb78200e
+
+26 | HARDEST | capture_26.pcap
+Flag: MALOY{bcc199b4f7c43d9c55643022}
+Recovery: Base64 decode HTTP, DNS TXT and UDP share; XOR all.
+Bytes: 1,673,763 | Packets: 3,724
+SHA-256: b9ac55ea47a1c5aa839139216529afc3547bed613477c2f01609305d480bd3fb
+
+27 | HARDEST | capture_27.pcap
+Flag: MALOY{1a6467215b56f13618a99317}
+Recovery: IPv4 fragment reassembly, UDP archive, gzip, JSON Base64.
+Bytes: 1,610,895 | Packets: 3,484
+SHA-256: 45b2f1fd56bcd914913992b69881bd0403c00fefc91931d8efd0532d0ebae503
+
+28 | HARDEST | capture_28.pcap
+Flag: MALOY{fe6253c30c64eb283fa98b0f}
+Recovery: Recover missing block 1 via XOR parity; truncate; Base85; gzip.
+Bytes: 1,528,860 | Packets: 3,416
+SHA-256: b278e6c9770965e348a2ec440a47825b5003efb2bdc489ca9bd9777bf761a7d0
+
+29 | HARDEST | capture_29.pcap
+Flag: MALOY{6d87af72b909048f1d76ace7}
+Recovery: Join Base64 key halves, verify hash, AES-GCM using manifest nonce/AAD.
+Bytes: 1,179,840 | Packets: 2,596
+SHA-256: 4cbe9fc9372df9cc4a9e7e2c651fa8e846d5fa857c0c16f9f1fcdb0504af7510
+
+30 | HARDEST | capture_30.pcap
+Flag: MALOY{2bfe7ee566e27b81906ce73b}
+Recovery: TCP reassemble; ZIP/gzip/TAR; JSON sort, reverse, Base64.
+Bytes: 1,557,523 | Packets: 3,257
+SHA-256: 4026543fa20464f4735ecc2fddf44455aa85f99d0b03b0ee6c7fe176abdd4583
