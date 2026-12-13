@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maloyroyorko.github.io/MALOY-PCAP-CTF-Archive/sitemap.xml
